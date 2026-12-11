@@ -1,6 +1,6 @@
 # Diffusion Inpainting: Sampling vs. Score Distillation
 
-A compact, **from-scratch PyTorch implementation** of class-conditional denoising diffusion on 16×16 MNIST, comparing two approaches to masked image completion:
+A compact PyTorch implementation of class-conditional denoising diffusion on 16×16 MNIST, comparing two approaches to masked image completion:
 
 - **DDPM inpainting:** reverse diffusion with known-region constraints at each timestep.
 - **Score Distillation Sampling (SDS):** direct pixel optimization guided by a frozen, class-conditional diffusion denoiser.
